@@ -1,0 +1,92 @@
+/* Custom Markdown Enhancements */
+/* Custom Markdown Enhancements */
+.prose h1,
+.prose h2,
+.prose h3 {
+  letter-spacing: -0.02em;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.prose p {
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+}
+
+.prose ul,
+.prose ol {
+  margin-bottom: 1.5rem;
+}
+
+.prose li {
+  margin-bottom: 0.5rem;
+}
+
+.prose strong {
+  color: #a7f3d0;
+  /* Emerald 200 */
+}
+
+.prose blockquote {
+  border-left-color: #3b82f6;
+  background: rgba(59, 130, 246, 0.05);
+  padding: 1rem 1.5rem;
+  border-radius: 0 0.75rem 0.75rem 0;
+  font-style: normal;
+  margin-bottom: 2rem;
+}
+
+.prose ul>li::marker {
+  color: #34d399;
+  /* Emerald 400 */
+}
+
+/* Institutional Table Styling */
+.prose table {
+  width: 100%;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  /* text-sm */
+  font-feature-settings: "tnum";
+}
+
+.prose thead th {
+  border-bottom: 1px solid #334155;
+  /* Slate 700 */
+  color: #94a3b8;
+  /* Slate 400 */
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding-bottom: 0.75rem;
+  text-align: left;
+}
+
+.prose tbody td {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #1e293b;
+  /* Slate 800 */
+  color: #e2e8f0;
+  /* Slate 200 */
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding-bottom: 0.75rem;
+  text-align: left;
+}
+
+.prose tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

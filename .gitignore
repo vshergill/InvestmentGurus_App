@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+.next
+
+# Environment files — NEVER commit these
+.env
+.env.*
+*.local
+supabase/.env
+
+# Test/scratch files
+test_*.js
+test_*.ts
+test_*.py
+*_test_output.txt
+verification_log.txt
+model_list.txt
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Other project subfolders (separate apps, not part of main deploy)
+InvestmentWriteUp/
+active_screener/

@@ -1,0 +1,73 @@
+MASTER CORE UPGRADE: The "Institutional" Pivot
+1. The "Teaser-to-Guru" Funnel Logic
+Objective: Capture leads and demonstrate value before requiring payment.
+
+Component: AnalysisDisplay.tsx
+
+Add an isTeaser boolean prop.
+
+If isTeaser is true:
+
+Render Section 1: Market Consensus with full clarity.
+
+Render Section 2: Mispricing Score with a high-quality CSS blur (backdrop-filter: blur(12px)).
+
+Overlay a centered, high-contrast "Join the Gurus" CTA card.
+
+Text: "Institutional-grade risk analysis is locked. Sign up to see the Failure Modes for [Ticker]."
+
+Component: SearchInput.tsx
+
+Logged Out User: Allow one search. On results, set isTeaser={true}.
+
+Logged In User (Trial): Check localStorage for guru_trial_used. If null, allow one full report (isTeaser={false}), then set guru_trial_used: true.
+
+Logged In User (Paid): If localStorage has guru_subscription_active, allow unlimited full reports.
+
+2. Killer Feature: The "Thesis Duel" (Head-to-Head Comparison)
+Objective: Create a feature unique to InvestmentGurus that solves the "Which stock should I buy?" problem.
+
+Logic: Create a new page /compare. Allow users to input two tickers (e.g., BYD vs. TSLA).
+
+AI Task: Instead of two separate reports, generate a Comparative Fragility Analysis.
+
+Output Table: Comparison of "Assumption Stretch" for both.
+
+Winner logic: "Which stock's price is more fragile based on current market narratives?"
+
+Paywall Hook: This feature should be Paid Only. Show a "Demo" of NVDA vs. AMD to entice users.
+
+3. Interactive Feature: The "Sensitivity Sandbox"
+Objective: Make the reports "playable" so users spend more time on the site.
+
+Logic: In AnalysisDisplay.tsx, take the Scenario Analysis data (Base/Upside/Downside).
+
+UI: Add Interactive Sliders to the Scenario Analysis section.
+
+Let the user adjust the "Probability %" of the Downside case.
+
+Live Feedback: As they slide the probability up, the "Mispricing Score" should visually increase/decrease in real-time.
+
+Why: This shifts the user from "reading an AI summary" to "conducting their own stress test."
+
+4. Institutional Aesthetic (CSS/UI)
+Objective: Look like a $2,000/month terminal, not a student project.
+
+Color Palette: Strictly Dark Mode. Background: #0A0A0A. Accents: #00FF41 (Terminal Green) for Bull/Low Risk, #FF3131 (Crisis Red) for Bear/High Risk.
+
+Typography: Use a clean, monospace font for data points (like prices and scores) and a sharp Sans-Serif for the analysis text.
+
+Component: Pricing.tsx
+
+The Anchor: Add a "Bloomberg Comparison" note. "A Bloomberg Terminal costs $2,000/mo. InvestmentGurus gives you the same analytical lens for $19."
+
+Tier 1 ($5): 24-Hour "All-Access" Pass. (The impulsive buy).
+
+Tier 2 ($19/mo): The "Watchman" Tier. Includes Unlimited Reports + Thesis Duel.
+
+5. System Prompt Update (The "Voice")
+Update the LLM instruction to ensure the quality matches the BYD/AIP standard:
+
+Constraint: "Avoid generic descriptions. Focus exclusively on Narrative Fragility and Assumption Stretch. If a company is warning about 'weakening outlook' (like BYD), the AI must highlight that as a high-probability failure mode."
+
+Formatting: Ensure all outputs follow the AnalysisData interface in types.ts strictly to avoid UI crashes.

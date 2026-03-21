@@ -1,0 +1,24 @@
+language: "en"
+reviews:
+  profile: "chill"
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  auto_review:
+    drafts: false
+    base_branches:
+      - "main"
+      - "master"
+chat:
+  auto_reply: true
+prompts:
+  custom_instructions: >
+    Please rigorously audit all code changes for security vulnerabilities.
+    Specifically, you MUST catch and flag:
+    1. SQL injection risks
+    2. Exposed credentials or secrets
+    3. Broken authentication or authorization
+    4. Race conditions (especially in financial/payment logic)
+    5. Inadequate input validation

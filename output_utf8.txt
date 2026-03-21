@@ -1,0 +1,11 @@
+﻿Γ£à Loaded GEMINI_API_KEY (Length: 39)
+≡ƒÜÇ Initializing GoogleGenerativeAI...
+≡ƒô¿ Sending request to Gemini...
+Γ£à API SUCCESS! Response Length: 458
+Preview: **Testing Corp (TEST_TICKER)**
+**Date:** February 21, 2026
+
+**I. Investment Thesis**
+* **Business rationale** ΓÇô Testing Corp is experiencing strong revenue growth.
+* **Management** ΓÇô CEO John Doe.
+* *
