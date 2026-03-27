@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@google/genai": "^1.34.0",
+    "@google/genai": "^1.46.0",
     "@google/generative-ai": "^0.24.1",
     "@langchain/google-genai": "^2.1.14",
     "@marsidev/react-turnstile": "^1.4.2",
